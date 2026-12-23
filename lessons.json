@@ -1,41 +1,411 @@
 [
-  {
-    "date": "2026-12-17",
-    "field": "umysl",
-    "title": "Efekt Zeigarnik w praktyce",
-    "hook": "Kelner pamięta tylko niezapłacone zamówienia.",
-    "intro": "Kelner pamięta wszystkie niezapłacone zamówienia, a chwilę po zapłacie zapomina, kto co jadł. Z tej kawiarnianej obserwacji wyrosło badanie, o którym psychologowie mówią do dziś, choć nowe badania pokazały, że prawda jest trochę inna niż słynna wersja.",
-    "body": "### Wyjaśnienie krok po kroku\n\n1. **Skąd pomysł.** Według przekazów obserwację o kelnerze zrobił profesor Zeigarnik, Kurt Lewin. Część źródeł przypisuje ją samej Zeigarnik, a historia może być po prostu anegdotą.\n2. **Teoria w tle.** Lewin uważał, że postanowienie, by coś zrobić, tworzy w głowie „napięcie” (coś jak wewnętrzna sprężyna). Dopóki zadanie trwa, sprężyna jest napięta i mózg trzyma sprawę pod ręką. Po zakończeniu sprężyna puszcza i można zapomnieć.\n3. **Analogia.** Każda niedokończona sprawa to otwarta karta w przeglądarce: zajmuje pamięć i co jakiś czas o sobie przypomina. Zakończona sprawa to zamknięta karta.\n4. **Eksperyment.** Uczestnicy dostawali od 15 do 22 krótkich zadań (układanki, proste rachunki), a części z nich nie pozwalano skończyć. Potem pytano, które zadania pamiętają. Przerwane przypominali sobie mniej więcej dwa razy częściej niż ukończone. Wyniki ukazały się w 1927 roku w niemieckim czasopiśmie „Psychologische Forschung”.\n5. **Zwrot akcji.** Przez prawie sto lat efekt powtarzano w poradnikach jako pewnik, ale w kolejnych badaniach bardzo trudno go potwierdzić. Metaanaliza z 2025 roku (zbiorcze podsumowanie wielu badań) nie znalazła lepszego zapamiętywania niedokończonych zadań. Potwierdziła za to skłonność do wracania do przerwanych zadań, czyli **efekt Owsiankiny**.\n\n### Ludzie w tej historii\n\n- **Bluma Zeigarnik (1900/1901–1988).** Urodziła się jako Bluma Gerstein w żydowskiej rodzinie w Prienai, małym miasteczku na dzisiejszej Litwie. Była jedynaczką; w szkole mówiła po rosyjsku, w domu w jidysz. Studiowała w Berlinie, doktorat zrobiła w 1927 roku, a w 1931 przeniosła się do Moskwy. Poznała ze sobą Lewina i słynnego radzieckiego psychologa Lwa Wygotskiego. Współtworzyła eksperymentalną psychopatologię (badanie, jak choroby psychiczne zmieniają myślenie) i od 1949 roku aż do śmierci pracowała na Uniwersytecie Moskiewskim.\n- **Kurt Lewin (1890–1947).** Niemiecko-żydowski psycholog urodzony w Mogilnie, dziś w Polsce. Uważany za ojca psychologii społecznej, czyli nauki o tym, jak ludzie wpływają na siebie nawzajem. W 1933 roku, po dojściu Hitlera do władzy, wyemigrował do USA.\n- **Maria Owsiankina.** Psycholożka z Rosji, koleżanka Zeigarnik z laboratorium Lewina w Berlinie. Zeigarnik badała pamięć, a Owsiankina zachowanie: czy ludzie sami wracają do przerwanej czynności, choć nikt im tego nie każe.\n\n### Przykłady z życia\n\n- **Seriale.** Odcinek kończy się w napięciu i ciągnie, żeby włączyć następny: przerwana historia domaga się dokończenia.\n- **Nauka.** Przerwanie nauki w ciekawym momencie ułatwia powrót następnego dnia.\n- **Odkładanie na później.** Najtrudniej zacząć. Po pierwszych 5 minutach sprawa staje się otwartą kartą, która ciągnie z powrotem.\n\n### Co z tego wynika dla mnie\n\nGdy nie chce ci się zabrać za projekt, nie czekaj na motywację: zacznij choć na 5 minut i przerwij w środku. Mózg sam będzie chciał wrócić. A jeśli niedokończone sprawy nie dają spać, zapisz je z następnym krokiem, żeby „zamknąć kartę” na noc.",
-    "quiz": [
-      {"q": "Kto opisał ten efekt w 1927 roku?", "a": ["Bluma Zeigarnik", "Iwan Pawłow", "Zygmunt Freud"], "ok": 0, "why": "Bluma Zeigarnik, pod kierunkiem Kurta Lewina. Pawłow badał odruchy u psów, a Freud stworzył psychoanalizę."},
-      {"q": "Co według efektu pamiętamy lepiej?", "a": ["Zadania skończone", "Zadania przerwane", "Zadania najłatwiejsze"], "ok": 1, "why": "Tak głosi klasyczna wersja efektu, choć nowe badania podważają ją jako regułę."},
-      {"q": "Jak go użyć, gdy brak chęci do pracy?", "a": ["Czekać na motywację", "Robić wiele naraz", "Zacząć choć 5 minut"], "ok": 2, "why": "Rozpoczęte zadanie ciągnie do dokończenia, czyli działa efekt Owsiankiny."}
+ {
+  "date": "2026-12-17",
+  "field": "umysl",
+  "title": "Efekt Zeigarnik w praktyce",
+  "hook": "Kelner pamięta tylko niezapłacone zamówienia.",
+  "intro": "Kelner pamięta wszystkie niezapłacone zamówienia, a chwilę po zapłacie zapomina, kto co jadł. Z tej kawiarnianej obserwacji wyrosło badanie, o którym psychologowie mówią do dziś, choć nowe badania pokazały, że prawda jest trochę inna niż słynna wersja.",
+  "body": "### Wyjaśnienie krok po kroku\n\n1. **Skąd pomysł.** Według przekazów obserwację o kelnerze zrobił profesor Zeigarnik, Kurt Lewin. Część źródeł przypisuje ją samej Zeigarnik, a historia może być po prostu anegdotą.\n2. **Teoria w tle.** Lewin uważał, że postanowienie, by coś zrobić, tworzy w głowie „napięcie” (coś jak wewnętrzna sprężyna). Dopóki zadanie trwa, sprężyna jest napięta i mózg trzyma sprawę pod ręką. Po zakończeniu sprężyna puszcza i można zapomnieć.\n3. **Analogia.** Każda niedokończona sprawa to otwarta karta w przeglądarce: zajmuje pamięć i co jakiś czas o sobie przypomina. Zakończona sprawa to zamknięta karta.\n4. **Eksperyment.** Uczestnicy dostawali od 15 do 22 krótkich zadań (układanki, proste rachunki), a części z nich nie pozwalano skończyć. Potem pytano, które zadania pamiętają. Przerwane przypominali sobie mniej więcej dwa razy częściej niż ukończone. Wyniki ukazały się w 1927 roku w niemieckim czasopiśmie „Psychologische Forschung”.\n5. **Zwrot akcji.** Przez prawie sto lat efekt powtarzano w poradnikach jako pewnik, ale w kolejnych badaniach bardzo trudno go potwierdzić. Metaanaliza z 2025 roku (zbiorcze podsumowanie wielu badań) nie znalazła lepszego zapamiętywania niedokończonych zadań. Potwierdziła za to skłonność do wracania do przerwanych zadań, czyli **efekt Owsiankiny**.\n\n### Ludzie w tej historii\n\n- **Bluma Zeigarnik (1900/1901–1988).** Urodziła się jako Bluma Gerstein w żydowskiej rodzinie w Prienai, małym miasteczku na dzisiejszej Litwie. Była jedynaczką; w szkole mówiła po rosyjsku, w domu w jidysz. Studiowała w Berlinie, doktorat zrobiła w 1927 roku, a w 1931 przeniosła się do Moskwy. Poznała ze sobą Lewina i słynnego radzieckiego psychologa Lwa Wygotskiego. Współtworzyła eksperymentalną psychopatologię (badanie, jak choroby psychiczne zmieniają myślenie) i od 1949 roku aż do śmierci pracowała na Uniwersytecie Moskiewskim.\n- **Kurt Lewin (1890–1947).** Niemiecko-żydowski psycholog urodzony w Mogilnie, dziś w Polsce. Uważany za ojca psychologii społecznej, czyli nauki o tym, jak ludzie wpływają na siebie nawzajem. W 1933 roku, po dojściu Hitlera do władzy, wyemigrował do USA.\n- **Maria Owsiankina.** Psycholożka z Rosji, koleżanka Zeigarnik z laboratorium Lewina w Berlinie. Zeigarnik badała pamięć, a Owsiankina zachowanie: czy ludzie sami wracają do przerwanej czynności, choć nikt im tego nie każe.\n\n### Przykłady z życia\n\n- **Seriale.** Odcinek kończy się w napięciu i ciągnie, żeby włączyć następny: przerwana historia domaga się dokończenia.\n- **Nauka.** Przerwanie nauki w ciekawym momencie ułatwia powrót następnego dnia.\n- **Odkładanie na później.** Najtrudniej zacząć. Po pierwszych 5 minutach sprawa staje się otwartą kartą, która ciągnie z powrotem.\n\n### Co z tego wynika dla mnie\n\nGdy nie chce ci się zabrać za projekt, nie czekaj na motywację: zacznij choć na 5 minut i przerwij w środku. Mózg sam będzie chciał wrócić. A jeśli niedokończone sprawy nie dają spać, zapisz je z następnym krokiem, żeby „zamknąć kartę” na noc.",
+  "quiz": [
+   {
+    "q": "Kto opisał ten efekt w 1927 roku?",
+    "a": [
+     "Bluma Zeigarnik",
+     "Iwan Pawłow",
+     "Zygmunt Freud"
     ],
-    "more": "Poszukaj „efekt Owsiankiny” i „efekt von Restorff” (dlaczego najlepiej pamiętamy to, co się wyróżnia).",
-    "sources": [
-      {"t": "Bluma Zeigarnik – Wikipedia", "u": "https://en.wikipedia.org/wiki/Bluma_Zeigarnik"},
-      {"t": "Ghibellini i Meier, metaanaliza 2025", "u": "https://ideas.repec.org/a/pal/palcom/v12y2025i1d10.1057_s41599-025-05000-w.html"},
-      {"t": "Simply Psychology", "u": "https://www.simplypsychology.org/zeigarnik-effect.html"}
-    ]
-  },
-  {
-    "date": "2026-12-18",
-    "field": "biz",
-    "title": "Indeks szminki",
-    "hook": "Kryzys? Ludzie kupują więcej szminek!",
-    "intro": "Kryzys? Ludzie kupują więcej szminek! Tak przynajmniej głosi jedna z najsłynniejszych „ciekawostek ekonomicznych”. Zobaczmy, ile w niej prawdy, a ile chwytliwej historii.",
-    "body": "### Wyjaśnienie krok po kroku\n\n1. **Na czym polega pomysł.** Kiedy w gospodarce robi się ciężko, ludzie odkładają duże zakupy: nowe auto, wakacje, drogą torebkę. Potrzeba sprawienia sobie przyjemności nie znika, więc szukają „małego luksusu” (drobnej rzeczy, która daje poczucie dogadzania sobie, a mało kosztuje). Szminka jest idealna: za kilkadziesiąt złotych można mieć markowy produkt.\n2. **Skąd nazwa.** Termin „indeks szminki” (ang. lipstick index) przypisuje się Leonardowi Lauderowi, szefowi firmy Estée Lauder. W 2001 roku, po zamachach z 11 września, zauważył, że jego firma sprzedaje więcej szminek, i uznał, że sprzedaż szminek może być wskaźnikiem (sygnałem ostrzegawczym) kłopotów w gospodarce.\n3. **Liczby.** W ostatnim kwartale 2001 roku sprzedaż szminek w USA wzrosła o 11%. Zwolennicy teorii przypominają też, że w czasie Wielkiego Kryzysu (1929–1933) sprzedaż kosmetyków podobno wzrosła o 25%.\n4. **Analogia.** W miesiącu zaciskania pasa nie kupisz nowego telefonu, ale lepszą kawę na mieście albo ulubioną czekoladę już tak. Szminka to taka „kawa na mieście” w świecie kosmetyków.\n5. **Wersja naukowa.** W 2012 roku psycholożka Sarah Hill pokazała w badaniach, że kobiety po przeczytaniu wiadomości o kryzysie chętniej wybierały produkty poprawiające wygląd, i to raczej droższe niż najtańsze.\n6. **Zwrot akcji.** W kryzysie 2008–2009 sprzedaż szminek w USA spadła. Krytycy twierdzą też, że wzrost z 2001 roku mógł wynikać z mody na kosmetyki celebrytów. Dziś indeks traktuje się raczej jako ciekawostkę i zjawisko psychologiczne niż poważny wskaźnik ekonomiczny.\n7. **Nowe wersje.** Pojawiły się „indeks lakieru do paznokci” (lata 2010.) i „indeks tuszu do rzęs” z pandemii: pod maseczką szminki nie widać, więc kupowano więcej kosmetyków do oczu.\n\n### Ludzie w tej historii\n\n- **Leonard Lauder (1933–2025).** Urodzony w Nowym Jorku starszy syn Estée i Josepha Lauderów. Przez dziesięciolecia kierował firmą i zrobił z niej światowego giganta; był też kolekcjonerem sztuki i filantropem. Zmarł w czerwcu 2025 roku w wieku 92 lat.\n- **Estée Lauder (1908–2004).** Urodzona w Queens jako Josephine Esther Mentzer, w rodzinie imigrantów z Europy Środkowej. Zaczynała od sprzedawania kremów wuja-chemika, w 1946 roku założyła z mężem własną firmę i słynęła z rozdawania darmowych próbek.\n- **Sarah E. Hill.** Amerykańska psycholożka ewolucyjna (bada, jak nasze zachowania ukształtowała ewolucja) z Texas Christian University. Jej badania z 2012 roku ukazały się w „Journal of Personality and Social Psychology”.\n- **Juliet Schor.** Amerykańska ekonomistka i socjolożka z Boston College, badaczka konsumpcjonizmu. W książce „The Overspent American” (1999) opisała, że kobiety kupują droższe szminki, bo używają ich na oczach innych, więc szminka pokazuje też status.\n\n### Przykłady\n\n- **2001:** po zamachach sprzedaż szminek w USA wzrosła o 11% w ostatnim kwartale. To początek całej teorii.\n- **2008:** w kryzysie finansowym sprzedaż szminek spadła, choć L’Oréal zwiększył wtedy sprzedaż o ok. 5%.\n- **2020:** maseczki zamieniły „indeks szminki” w „indeks tuszu do rzęs”.\n\n### Co z tego wynika dla mnie\n\nNie opieraj decyzji inwestycyjnych na jednym chwytliwym wskaźniku. Ale w trudnych czasach firmy sprzedające tanie przyjemności (kosmetyki, słodycze, kawa) często radzą sobie lepiej niż te sprzedające drogie rzeczy.",
-    "quiz": [
-      {"q": "Kto ukuł termin w 2001 r.?", "a": ["Warren Buffett", "Leonard Lauder", "Coco Chanel"], "ok": 1, "why": "Szef Estée Lauder zauważył wzrost sprzedaży szminek po 11 września. Buffett to inwestor, Chanel projektantka mody."},
-      {"q": "Szminki po 9/11 (IV kw. 2001):", "a": ["+11%", "-11%", "bez zmian"], "ok": 0, "why": "Tyle wzrosła sprzedaż szminek w USA w ostatnim kwartale 2001 roku."},
-      {"q": "Co stało się w kryzysie 2008-09?", "a": ["Sprzedaż wzrosła", "Szminki zniknęły", "Sprzedaż spadła"], "ok": 2, "why": "W kryzysie 2008–2009 szminki sprzedawały się gorzej, więc indeks nie zawsze działa."}
+    "ok": 0,
+    "why": "Bluma Zeigarnik, pod kierunkiem Kurta Lewina. Pawłow badał odruchy u psów, a Freud stworzył psychoanalizę."
+   },
+   {
+    "q": "Co według efektu pamiętamy lepiej?",
+    "a": [
+     "Zadania skończone",
+     "Zadania przerwane",
+     "Zadania najłatwiejsze"
     ],
-    "more": "Poszukaj „wskaźniki recesji” (np. „indeks długości spódnic”) i sprawdź, jak w kryzysach radziły sobie akcje spółek kosmetycznych na tle rynku.",
-    "sources": [
-      {"t": "Lipstick effect – Wikipedia", "u": "https://en.wikipedia.org/wiki/Lipstick_effect"},
-      {"t": "Scientific American", "u": "https://www.scientificamerican.com/blog/guest-blog/lipstick-the-recession-and-evolutionary-psychology/"},
-      {"t": "TCU Magazine – Lip service", "u": "https://magazine.tcu.edu/fall-2012/lip-service/"},
-      {"t": "CBS News – Leonard Lauder", "u": "https://www.cbsnews.com/news/leonard-lauder-dies-age-92-estee-lauder-ceo"}
-    ]
-  }
+    "ok": 1,
+    "why": "Tak głosi klasyczna wersja efektu, choć nowe badania podważają ją jako regułę."
+   },
+   {
+    "q": "Jak go użyć, gdy brak chęci do pracy?",
+    "a": [
+     "Czekać na motywację",
+     "Robić wiele naraz",
+     "Zacząć choć 5 minut"
+    ],
+    "ok": 2,
+    "why": "Rozpoczęte zadanie ciągnie do dokończenia, czyli działa efekt Owsiankiny."
+   }
+  ],
+  "more": "Poszukaj „efekt Owsiankiny” i „efekt von Restorff” (dlaczego najlepiej pamiętamy to, co się wyróżnia).",
+  "sources": [
+   {
+    "t": "Bluma Zeigarnik – Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Bluma_Zeigarnik"
+   },
+   {
+    "t": "Ghibellini i Meier, metaanaliza 2025",
+    "u": "https://ideas.repec.org/a/pal/palcom/v12y2025i1d10.1057_s41599-025-05000-w.html"
+   },
+   {
+    "t": "Simply Psychology",
+    "u": "https://www.simplypsychology.org/zeigarnik-effect.html"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-18",
+  "field": "biz",
+  "title": "Indeks szminki",
+  "hook": "Kryzys? Ludzie kupują więcej szminek!",
+  "intro": "Kryzys? Ludzie kupują więcej szminek! Tak przynajmniej głosi jedna z najsłynniejszych „ciekawostek ekonomicznych”. Zobaczmy, ile w niej prawdy, a ile chwytliwej historii.",
+  "body": "### Wyjaśnienie krok po kroku\n\n1. **Na czym polega pomysł.** Kiedy w gospodarce robi się ciężko, ludzie odkładają duże zakupy: nowe auto, wakacje, drogą torebkę. Potrzeba sprawienia sobie przyjemności nie znika, więc szukają „małego luksusu” (drobnej rzeczy, która daje poczucie dogadzania sobie, a mało kosztuje). Szminka jest idealna: za kilkadziesiąt złotych można mieć markowy produkt.\n2. **Skąd nazwa.** Termin „indeks szminki” (ang. lipstick index) przypisuje się Leonardowi Lauderowi, szefowi firmy Estée Lauder. W 2001 roku, po zamachach z 11 września, zauważył, że jego firma sprzedaje więcej szminek, i uznał, że sprzedaż szminek może być wskaźnikiem (sygnałem ostrzegawczym) kłopotów w gospodarce.\n3. **Liczby.** W ostatnim kwartale 2001 roku sprzedaż szminek w USA wzrosła o 11%. Zwolennicy teorii przypominają też, że w czasie Wielkiego Kryzysu (1929–1933) sprzedaż kosmetyków podobno wzrosła o 25%.\n4. **Analogia.** W miesiącu zaciskania pasa nie kupisz nowego telefonu, ale lepszą kawę na mieście albo ulubioną czekoladę już tak. Szminka to taka „kawa na mieście” w świecie kosmetyków.\n5. **Wersja naukowa.** W 2012 roku psycholożka Sarah Hill pokazała w badaniach, że kobiety po przeczytaniu wiadomości o kryzysie chętniej wybierały produkty poprawiające wygląd, i to raczej droższe niż najtańsze.\n6. **Zwrot akcji.** W kryzysie 2008–2009 sprzedaż szminek w USA spadła. Krytycy twierdzą też, że wzrost z 2001 roku mógł wynikać z mody na kosmetyki celebrytów. Dziś indeks traktuje się raczej jako ciekawostkę i zjawisko psychologiczne niż poważny wskaźnik ekonomiczny.\n7. **Nowe wersje.** Pojawiły się „indeks lakieru do paznokci” (lata 2010.) i „indeks tuszu do rzęs” z pandemii: pod maseczką szminki nie widać, więc kupowano więcej kosmetyków do oczu.\n\n### Ludzie w tej historii\n\n- **Leonard Lauder (1933–2025).** Urodzony w Nowym Jorku starszy syn Estée i Josepha Lauderów. Przez dziesięciolecia kierował firmą i zrobił z niej światowego giganta; był też kolekcjonerem sztuki i filantropem. Zmarł w czerwcu 2025 roku w wieku 92 lat.\n- **Estée Lauder (1908–2004).** Urodzona w Queens jako Josephine Esther Mentzer, w rodzinie imigrantów z Europy Środkowej. Zaczynała od sprzedawania kremów wuja-chemika, w 1946 roku założyła z mężem własną firmę i słynęła z rozdawania darmowych próbek.\n- **Sarah E. Hill.** Amerykańska psycholożka ewolucyjna (bada, jak nasze zachowania ukształtowała ewolucja) z Texas Christian University. Jej badania z 2012 roku ukazały się w „Journal of Personality and Social Psychology”.\n- **Juliet Schor.** Amerykańska ekonomistka i socjolożka z Boston College, badaczka konsumpcjonizmu. W książce „The Overspent American” (1999) opisała, że kobiety kupują droższe szminki, bo używają ich na oczach innych, więc szminka pokazuje też status.\n\n### Przykłady\n\n- **2001:** po zamachach sprzedaż szminek w USA wzrosła o 11% w ostatnim kwartale. To początek całej teorii.\n- **2008:** w kryzysie finansowym sprzedaż szminek spadła, choć L’Oréal zwiększył wtedy sprzedaż o ok. 5%.\n- **2020:** maseczki zamieniły „indeks szminki” w „indeks tuszu do rzęs”.\n\n### Co z tego wynika dla mnie\n\nNie opieraj decyzji inwestycyjnych na jednym chwytliwym wskaźniku. Ale w trudnych czasach firmy sprzedające tanie przyjemności (kosmetyki, słodycze, kawa) często radzą sobie lepiej niż te sprzedające drogie rzeczy.",
+  "quiz": [
+   {
+    "q": "Kto ukuł termin w 2001 r.?",
+    "a": [
+     "Warren Buffett",
+     "Leonard Lauder",
+     "Coco Chanel"
+    ],
+    "ok": 1,
+    "why": "Szef Estée Lauder zauważył wzrost sprzedaży szminek po 11 września. Buffett to inwestor, Chanel projektantka mody."
+   },
+   {
+    "q": "Szminki po 9/11 (IV kw. 2001):",
+    "a": [
+     "+11%",
+     "-11%",
+     "bez zmian"
+    ],
+    "ok": 0,
+    "why": "Tyle wzrosła sprzedaż szminek w USA w ostatnim kwartale 2001 roku."
+   },
+   {
+    "q": "Co stało się w kryzysie 2008-09?",
+    "a": [
+     "Sprzedaż wzrosła",
+     "Szminki zniknęły",
+     "Sprzedaż spadła"
+    ],
+    "ok": 2,
+    "why": "W kryzysie 2008–2009 szminki sprzedawały się gorzej, więc indeks nie zawsze działa."
+   }
+  ],
+  "more": "Poszukaj „wskaźniki recesji” (np. „indeks długości spódnic”) i sprawdź, jak w kryzysach radziły sobie akcje spółek kosmetycznych na tle rynku.",
+  "sources": [
+   {
+    "t": "Lipstick effect – Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Lipstick_effect"
+   },
+   {
+    "t": "Scientific American",
+    "u": "https://www.scientificamerican.com/blog/guest-blog/lipstick-the-recession-and-evolutionary-psychology/"
+   },
+   {
+    "t": "TCU Magazine – Lip service",
+    "u": "https://magazine.tcu.edu/fall-2012/lip-service/"
+   },
+   {
+    "t": "CBS News – Leonard Lauder",
+    "u": "https://www.cbsnews.com/news/leonard-lauder-dies-age-92-estee-lauder-ceo"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-19",
+  "field": "jezyk",
+  "title": "Włoski: w kawiarni",
+  "hook": "Po 11:00 cappuccino zdradza turystę!",
+  "quiz": [
+   {
+    "q": "Co dostaniesz, mówiąc „un caffè”?",
+    "a": [
+     "Kawę z mlekiem",
+     "Espresso",
+     "Kawę mrożoną"
+    ],
+    "ok": 1,
+    "why": "We Włoszech „caffè” to domyślnie espresso. Kawa z mlekiem to „caffè latte”."
+   },
+   {
+    "q": "Gdzie kawa jest zwykle tańsza?",
+    "a": [
+     "Al banco",
+     "Al tavolo",
+     "Na wynos"
+    ],
+    "ok": 0,
+    "why": "Przy ladzie (al banco) płacisz najmniej, za stolik z obsługą dopłacasz."
+   },
+   {
+    "q": "Do kiedy Włosi piją cappuccino?",
+    "a": [
+     "Do kolacji",
+     "Przez cały dzień",
+     "Do ok. 11:00"
+    ],
+    "ok": 2,
+    "why": "Kawa z mlekiem to napój śniadaniowy, później Włosi zamawiają espresso."
+   }
+  ],
+  "intro": "Po 11:00 cappuccino zdradza turystę! Włoska kawa to nie tylko napój, ale cały zestaw niepisanych zasad i krótkich słów. Dziś nauczysz się zamawiać jak miejscowy i dowiesz się, kto wymyślił espresso.",
+  "body": "### Wyjaśnienie krok po kroku\n\n1. **„Caffè” to espresso.** We Włoszech słowo **caffè** (czytaj: *kaf-FE*, akcent na końcu) oznacza po prostu małe, mocne espresso. Wystarczy: *„Un caffè, per favore”* (Jedną kawę, proszę). Dostaniesz malutką filiżankę, często ze szklanką wody.\n2. **Uwaga na „latte”.** *Latte* po włosku to po prostu **mleko**. Jeśli powiesz samo „un latte”, możesz dostać szklankę mleka. Kawa z dużą ilością mleka to **caffè latte**.\n3. **Bar, nie kawiarnia.** Włosi piją kawę w miejscu, które nazywa się **il bar**. To nie pub, tylko lokal z ladą, kawą i rogalikami. Kawę pije się szybko, często na stojąco, w 2–3 minuty.\n4. **Al banco czy al tavolo.** *Al banco* znaczy „przy ladzie”, *al tavolo* – „przy stoliku”. Ta sama kawa **przy ladzie jest tańsza** (espresso zwykle ok. 1–1,20 €), a za stolik z obsługą płacisz więcej. W turystycznych miejscach, np. na głównym placu, cena przy stoliku może być nawet 3 razy wyższa.\n5. **Najpierw kasa, potem lada.** W wielu barach najpierw płacisz w kasie (**la cassa**), dostajesz paragon (**lo scontrino**), kładziesz go na ladzie i dopiero wtedy zamawiasz u baristy.\n6. **Zasada 11:00.** Kawy z dużą ilością mleka (cappuccino, caffè latte) Włosi piją **do śniadania**, z rogalikiem (*cornetto*). Po mniej więcej 10–11 rano i po obiedzie zamawia się już espresso. Wielu Włochów wierzy, że mleko po posiłku psuje trawienie. Nikt cię nie wyrzuci, ale cappuccino do pizzy od razu zdradza turystę.\n7. **Jeden rozmiar.** Nie ma „small, medium, large”. Każdy napój ma jeden standardowy rozmiar (wyjątek: lotniska i duże dworce).\n\n### Słowniczek – co zamówić\n\n- **un caffè** – espresso\n- **un caffè macchiato** – espresso „poplamione” (*macchiato* = poplamiony) odrobiną spienionego mleka\n- **un caffè lungo** – espresso z większą ilością wody, łagodniejsze\n- **un caffè ristretto** – espresso „ścieśnione”: mniej wody, krótsze i mocniejsze\n- **un caffè corretto** – espresso „poprawione” kieliszkiem grappy lub innego alkoholu\n- **un cappuccino** – espresso z mlekiem i grubą pianką, tylko rano\n- **un caffè latte** – kawa z dużą ilością mleka\n- **un marocchino** – espresso z kakao i mleczną pianką, w małej szklaneczce\n- **un cornetto** – włoski rogalik do porannej kawy\n\n### Gotowe zwroty\n\n- *Buongiorno! Un caffè, per favore.* – Dzień dobry! Espresso poproszę.\n- *Quanto costa?* – Ile kosztuje?\n- *Posso pagare con la carta?* – Mogę zapłacić kartą?\n- *Il conto, per favore.* – Rachunek poproszę (przy stoliku).\n- *Grazie, buona giornata!* – Dziękuję, miłego dnia!\n\n### Ludzie w tej historii\n\n- **Angelo Moriondo (1851–1914).** Przedsiębiorca z Turynu, prowadził hotel i bar. W 1884 roku opatentował maszynę, która przygotowywała kawę szybko dzięki parze i gorącej wodzie. Robiła ona kawę hurtowo, a nie pojedyncze filiżanki, i nie trafiła do masowej produkcji.\n- **Luigi Bezzera.** Mediolański mechanik i wynalazca. 19 grudnia 1901 roku zgłosił patent na ulepszoną maszynę, która robiła kawę „na zamówienie”, filiżanka po filiżance. To dzięki niemu kawa stała się „espresso”, czyli robiona szybko, specjalnie dla ciebie.\n- **Desiderio Pavoni.** Przedsiębiorca z Mediolanu, który odkupił patent Bezzery i w 1905 roku założył firmę **La Pavoni**. Na targach w Mediolanie w 1906 roku pokazali maszynę pod nazwą „Caffè Espresso”.\n- **Achille Gaggia (1895–1961).** Właściciel baru w Mediolanie. W 1938 roku opatentował maszynę bez pary, w której woda pod wysokim ciśnieniem przeciskana jest przez kawę. Efekt: złota pianka na espresso, czyli **crema**. W 1947 roku założył firmę Gaggia. Klienci najpierw nie ufali „piance”, więc reklamował ją jako *caffè crema*, „naturalny krem kawy”.\n\n### Przykład: poranek w barze w Rzymie\n\nWchodzisz o 8:30, mówisz *„Buongiorno!”*, płacisz w kasie za *un cappuccino e un cornetto*, kładziesz scontrino na ladzie i pijesz przy barze. Zapłacisz ok. 2,50 €. Wracasz o 14:00 po obiedzie i mówisz już tylko: *„Un caffè, per favore”*. Wypijasz w minutę, stojąc – zupełnie jak Włoch.\n\n### Co z tego wynika dla mnie\n\nTrzy słowa wystarczą, żeby w każdym włoskim barze czuć się pewnie: **caffè, banco, scontrino**. A jeśli kusi cię cappuccino po południu – zamów, ale wiedz, że barista się uśmiechnie.",
+  "more": "Poczytaj o włoskich regionalnych kawach (np. „caffè alla nocciola” z Neapolu czy „bicerin” z Turynu) i poćwicz liczebniki, żeby rozumieć ceny w kasie.",
+  "sources": [
+   {
+    "t": "The Local Italy – How to drink coffee like an Italian",
+    "u": "https://www.thelocal.it/20211119/where-when-and-how-to-drink-coffee-like-an-italian"
+   },
+   {
+    "t": "Luigi Bezzera – Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Luigi_Bezzera"
+   },
+   {
+    "t": "Gaggia – Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Gaggia"
+   },
+   {
+    "t": "Smithsonian – The long history of the espresso machine",
+    "u": "https://www.smithsonianmag.com/innovation/the-long-history-of-the-espresso-machine-126012814/"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-20",
+  "field": "nauka",
+  "title": "Niesporczaki w kosmosie",
+  "hook": "Przeżyły kosmos bez skafandra!",
+  "quiz": [
+   {
+    "q": "Ile nóg ma niesporczak?",
+    "a": [
+     "6",
+     "8",
+     "10"
+    ],
+    "ok": 1,
+    "why": "Niesporczak ma 4 pary krótkich nóżek z pazurkami, czyli 8."
+   },
+   {
+    "q": "W którym roku poleciały w kosmos?",
+    "a": [
+     "2007",
+     "1969",
+     "2015"
+    ],
+    "ok": 0,
+    "why": "We wrześniu 2007 roku poleciały na satelicie FOTON-M3 w eksperymencie TARDIS."
+   },
+   {
+    "q": "Co szkodziło im w kosmosie?",
+    "a": [
+     "Próżnia",
+     "Zimno",
+     "Promienie UV"
+    ],
+    "ok": 2,
+    "why": "Próżnię przetrwały bez większych strat, ale pełne słoneczne UV zabiło prawie wszystkie wystawione osobniki."
+   }
+  ],
+  "intro": "Mają pół milimetra, osiem nóżek i wyglądają jak pluszowe misie pod mikroskopem. A jednak w 2007 roku jako pierwsze znane zwierzęta przeżyły bezpośredni kontakt z otwartym kosmosem. Zobaczmy, jak to możliwe i co je jednak pokonało.",
+  "body": "### Kim jest niesporczak?\n\n**Niesporczaki** (łac. *Tardigrada*, ang. *water bears*, czyli „wodne niedźwiadki”) to maleńkie zwierzęta, zwykle o długości od 0,1 do 0,5 milimetra. Gołym okiem ledwo je widać jako biały punkcik, ale pod mikroskopem wyglądają jak pulchne, przezroczyste misie z pyszczkiem w kształcie ryjka.\n\n- Mają **8 krótkich nóżek** (4 pary), zakończonych pazurkami.\n- Żyją niemal wszędzie: w mchu na dachu, w porostach na drzewie, w glebie, w morzu, w Himalajach i na Antarktydzie.\n- Znamy ponad **1300 gatunków**. Najłatwiej znaleźć je w zwykłym mchu: wystarczy namoczyć kępkę w wodzie i obejrzeć pod mikroskopem.\n\n### Krótka historia odkrycia\n\n1. **Johann August Ephraim Goeze (1731–1793)** – niemiecki pastor i przyrodnik amator z Quedlinburga, który w wolnym czasie badał drobne organizmy wodne. W **1773 roku** jako pierwszy opisał niesporczaka i nazwał go *kleiner Wasserbär*, czyli „mały wodny niedźwiadek”.\n2. **Lazzaro Spallanzani (1729–1799)** – włoski ksiądz i biolog, jeden z ojców biologii doświadczalnej (badał m.in. trawienie, rozmnażanie i to, jak nietoperze orientują się w ciemności). W **1776 roku** nazwał te zwierzęta *il tardigrado* – „powolny krokiem”, bo poruszają się bardzo ociężale. Od tego pochodzi naukowa nazwa *Tardigrada*. Zauważył też, że wysuszone niesporczaki „ożywają” po dodaniu wody.\n3. Polska nazwa „niesporczak” też nawiązuje do powolności: „niesporo” znaczy niezręcznie, opieszale.\n\n### Supermoc: kryptobioza\n\nSekret niesporczaków to **kryptobioza** (z greckiego „ukryte życie”) – stan, w którym metabolizm (wszystkie procesy życiowe w organizmie) praktycznie się zatrzymuje. Termin wprowadził w 1959 roku **David Keilin (1887–1963)**, brytyjski biochemik urodzony w Moskwie, znany z odkrycia cytochromów – białek, dzięki którym komórki „oddychają”.\n\nJak to działa krok po kroku:\n\n1. **Wysychanie.** Gdy środowisko wysycha, niesporczak wciąga nóżki i głowę i zwija się w suchą kuleczkę zwaną **„baryłką”** (ang. *tun*).\n2. **Pozbycie się wody.** Traci nawet ok. **97% wody** z ciała. Metabolizm spada do mniej niż 0,01% normalnego poziomu.\n3. **Ochrona komórek.** Organizm produkuje specjalne substancje: cukier **trehalozę** i unikalne **białka TDP** (białka występujące tylko u niesporczaków). Zamieniają one wnętrze komórek w coś w rodzaju szkła – cząsteczki nie rozpadają się, tylko „zastygają” w bezruchu.\n4. **Ochrona DNA.** Niektóre gatunki mają białko **Dsup** (od ang. *damage suppressor*, „tłumik uszkodzeń”), które otula DNA i chroni je przed promieniowaniem. Odkryli je w 2016 roku japońscy naukowcy pod kierunkiem Takumy Hashimoto z Uniwersytetu Tokijskiego.\n5. **Powrót do życia.** Po kontakcie z wodą baryłka pęcznieje, a niesporczak po kilkudziesięciu minutach znów chodzi i je, jakby nic się nie stało.\n\nW stanie baryłki niesporczaki przetrwały w laboratorium temperatury od blisko zera absolutnego (−272°C) do ponad 100°C, ogromne ciśnienie i dawki promieniowania setki razy większe niż śmiertelne dla człowieka.\n\n### Lot w kosmos: misja FOTON-M3 (2007)\n\nSkoro przetrwają tyle na Ziemi, naukowcy zapytali: **czy przeżyją w otwartym kosmosie?**\n\n1. **Pomysłodawca.** Za eksperymentem stał **K. Ingemar Jönsson** – szwedzki ekolog z Uniwersytetu w Kristianstad, specjalista od niesporczaków, który promował je jako „zwierzę modelowe” do badań kosmicznych.\n2. **Start.** We wrześniu **2007 roku** z kosmodromu Bajkonur wystartował bezzałogowy rosyjski satelita **FOTON-M3**. Na jego pokładzie była europejska (ESA) kapsuła badawcza **BIOPAN**, która w kosmosie otwierała się jak pudełko.\n3. **Eksperyment TARDIS** (*Tardigrades in Space*). Wysuszone niesporczaki dwóch gatunków (*Richtersius coronifer* i *Milnesium tardigradum*) przez **10 dni** krążyły na orbicie ok. 260–280 km nad Ziemią.\n4. **Dwie grupy.** \n   - Grupa 1: wystawiona tylko na **próżnię kosmiczną** (brak powietrza, skrajne odwodnienie, zimno).\n   - Grupa 2: próżnia **plus pełne promieniowanie ultrafioletowe (UV) ze Słońca**, niefiltrowane przez atmosferę.\n\n### Wyniki – co je zabijało?\n\n- **Próżnia prawie im nie szkodziła.** Niesporczaki z grupy 1 po powrocie i namoczeniu ożyły w podobnym odsetku co zwierzęta kontrolne, które zostały na Ziemi. Co więcej, składały jaja, z których wykluwały się zdrowe młode.\n- **Promienie UV były zabójcze.** W grupie z pełnym UV przeżyła tylko garstka zwierząt (kilka osobników *M. tardigradum*). Słoneczny ultrafiolet poza atmosferą jest ok. 1000 razy silniejszy niż ten, który dociera do nas na plaży.\n- **Wniosek:** niesporczaki stały się **pierwszymi znanymi zwierzętami, które przeżyły bezpośrednią ekspozycję na otwarty kosmos** – bez skafandra, bez osłony. Wyniki opublikowano w 2008 roku w czasopiśmie *Current Biology*.\n\nAnalogia: próżnia dla wysuszonego niesporczaka to jak dla suszonego grzyba – nie ma już czego „wysuszyć”. Ale UV działa jak niewidzialna strzelanina w DNA – a uszkodzonego DNA nie da się naprawić, kiedy organizm „śpi”.\n\n### Co było dalej?\n\n- **2011** – niesporczaki poleciały na Międzynarodową Stację Kosmiczną (eksperyment TARDIKISS, prom Endeavour). Mikrograwitacja i promieniowanie kosmiczne wewnątrz statku nie zaszkodziły im znacząco.\n- **2011** – miały lecieć na księżyc Marsa, Fobos, w misji Fobos-Grunt, ale sonda nie opuściła orbity Ziemi i spłonęła w atmosferze.\n- **2019** – kapsuła z wysuszonymi niesporczakami była na pokładzie izraelskiego lądownika **Beresheet**, który rozbił się na Księżycu. Późniejsze testy (strzelanie niesporczakami z działa) pokazały, że raczej nie przeżyły uderzenia, a nawet gdyby – bez wody nie mogłyby się obudzić.\n\n### Dlaczego to ważne?\n\n1. **Medycyna.** Trehaloza i białka niesporczaków mogą pomóc przechowywać szczepionki i leki bez lodówki.\n2. **Loty kosmiczne.** Białko Dsup badane jest jako sposób ochrony komórek astronautów przed promieniowaniem.\n3. **Życie poza Ziemią.** Skoro zwierzę może przetrwać próżnię, rośnie szansa, że proste życie mogłoby przenosić się między planetami (hipoteza **panspermii**) – choć to wciąż tylko hipoteza.\n\n### Zapamiętaj\n\n- Niesporczak = **8 nóżek**, ok. 0,5 mm, żyje m.in. w mchu.\n- Kryptobioza = „uśpienie” w formie suchej **baryłki**.\n- **2007, FOTON-M3**: przeżyły próżnię, ale **promienie UV** okazały się zabójcze.",
+  "more": "Poczytaj o białku Dsup i o tym, czy da się przenieść „pancerz” niesporczaków do ludzkich komórek. Ciekawy jest też temat panspermii – hipotezy o wędrówce życia między planetami.",
+  "sources": [
+   {
+    "t": "ESA – Tiny animals survive exposure to space",
+    "u": "https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/Research/Tiny_animals_survive_exposure_to_space"
+   },
+   {
+    "t": "National Geographic – Tardigrades become first animals to survive vacuum of space",
+    "u": "https://www.nationalgeographic.com/science/article/tardigrades-become-first-animals-to-survive-vacuum-of-space"
+   },
+   {
+    "t": "Wikipedia – Tardigrades in space",
+    "u": "https://en.wikipedia.org/wiki/Tardigrades_in_space"
+   },
+   {
+    "t": "The Public Domain Review – The First Image of a Tardigrade (1773)",
+    "u": "https://publicdomainreview.org/collection/tardigrade/"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-21",
+  "field": "nauka",
+  "title": "Zimą bliżej Słońca",
+  "hook": "Zimą Ziemia jest bliżej Słońca niż latem!",
+  "quiz": [
+   {
+    "q": "Kiedy Ziemia jest najbliżej Słońca?",
+    "a": [
+     "W lipcu",
+     "Na początku stycznia",
+     "W marcu"
+    ],
+    "ok": 1,
+    "why": "Peryhelium wypada na początku stycznia, w 2027 roku 3 stycznia. Najdalej jesteśmy na początku lipca."
+   },
+   {
+    "q": "O ile bliżej jest wtedy Ziemia?",
+    "a": [
+     "ok. 5 mln km",
+     "ok. 500 km",
+     "ok. 50 mln km"
+    ],
+    "ok": 0,
+    "why": "Ok. 147,1 mln km w styczniu wobec ok. 152,1 mln km w lipcu, czyli tylko ok. 3% różnicy."
+   },
+   {
+    "q": "Co naprawdę powoduje pory roku?",
+    "a": [
+     "Odległość od Słońca",
+     "Aktywność Słońca",
+     "Nachylenie osi Ziemi"
+    ],
+    "ok": 2,
+    "why": "Oś Ziemi jest nachylona o ok. 23,4°, więc raz jedna, raz druga półkula dostaje bardziej pionowe promienie i dłuższe dni."
+   }
+  ],
+  "intro": "Zimą Ziemia jest bliżej Słońca niż latem! Dziś mamy najkrótszy dzień w roku, a za niecałe dwa tygodnie Ziemia będzie najbliżej Słońca w całym roku. Brzmi jak sprzeczność? Zobaczmy, skąd naprawdę biorą się pory roku i dlaczego odległość od Słońca ma tu niewiele do powiedzenia.",
+  "body": "### Zaskakujący fakt na start\n\nZa niecałe dwa tygodnie, **3 stycznia 2027 roku około 4:00 w nocy czasu polskiego**, Ziemia znajdzie się w **peryhelium** – czyli w punkcie swojej orbity najbliższym Słońca. Będzie wtedy od niego oddalona o około **147,1 mln km**. Na początku lipca, w **aphelium** (punkcie najdalszym), dystans urośnie do około **152,1 mln km**. Różnica to mniej więcej **5 mln km**, czyli około 3%.\n\nInnymi słowy: kiedy w Polsce skrobiemy szyby samochodów, jesteśmy bliżej Słońca niż w upalne lipcowe popołudnia. Jak to możliwe? Rozłóżmy to na części.\n\n### Krok 1: Orbita Ziemi to nie idealne koło\n\n1. **Elipsa zamiast okręgu.** Ziemia krąży wokół Słońca po **elipsie** – lekko spłaszczonym okręgu. Słońce nie leży w samym środku tej elipsy, tylko w jednym z dwóch punktów zwanych **ogniskami**. Dlatego raz w roku jesteśmy trochę bliżej, a pół roku później trochę dalej.\n2. **Jak bardzo spłaszczona?** Bardzo mało. Miarą spłaszczenia jest **mimośród** (ekscentryczność): 0 oznacza idealne koło, a liczby bliskie 1 – bardzo wydłużoną elipsę. Dla Ziemi mimośród wynosi tylko ok. **0,017**. Gdybyś narysował orbitę Ziemi na kartce, gołym okiem nie odróżniłbyś jej od koła.\n3. **Nazwy punktów.** *Peryhelium* pochodzi od greckiego *peri* (blisko) + *helios* (Słońce). *Aphelium* – od *apo* (daleko) + *helios*. Peryhelium wypada zawsze na początku stycznia, aphelium na początku lipca.\n\n### Krok 2: Kto to odkrył – Kepler i Tycho\n\nPrzez prawie 2000 lat astronomowie wierzyli, że ciała niebieskie poruszają się po idealnych okręgach, bo okrąg uważano za figurę „doskonałą”. Przełom przyniosła współpraca dwóch bardzo różnych ludzi.\n\n- **Tycho Brahe (1546–1601)** – duński szlachcic i astronom, ekscentryk ze sztucznym nosem (prawdziwy stracił w pojedynku na szpady, gdy był studentem). Na wyspie Hven zbudował obserwatorium Uraniborg i przez ponad 20 lat mierzył pozycje planet – **bez teleskopu**, a mimo to z dokładnością niespotykaną w jego czasach. Pod koniec życia pracował w Pradze jako astronom cesarza Rudolfa II.\n- **Johannes Kepler (1571–1630)** – niemiecki matematyk i astronom z ubogiej rodziny, od dziecka słabego zdrowia i ze słabym wzrokiem. W 1600 roku, wygnany z Grazu za wyznanie protestanckie, trafił do Pragi jako asystent Tychona. Tycho dał mu do rozwiązania „problem Marsa”, którego orbita uparcie nie pasowała do okręgów. Po śmierci Tychona Kepler przejął jego dane i po latach obliczeń doszedł do wniosku, że planety krążą po **elipsach**. Ogłosił to w 1609 roku w dziele *Astronomia nova* („Nowa astronomia”).\n\nKepler sformułował trzy prawa ruchu planet. Dla nas najważniejsze są dwa pierwsze:\n\n1. **Pierwsze prawo:** każda planeta krąży po elipsie, a Słońce leży w jednym z jej ognisk.\n2. **Drugie prawo:** linia łącząca planetę ze Słońcem zakreśla w równych odstępach czasu równe pola. W praktyce: **planeta przyspiesza, gdy jest blisko Słońca, i zwalnia, gdy jest daleko.**\n\n### Krok 3: To co w takim razie robi pory roku?\n\nSkoro odległość ma tak małe znaczenie, prawdziwą przyczyną musi być coś innego. Tym czymś jest **nachylenie osi Ziemi**.\n\n1. **Oś jest przechylona.** Ziemia obraca się wokół osi, która nie jest prostopadła do płaszczyzny orbity, tylko odchylona o ok. **23,4°**. Co ważne, ta oś przez cały rok „celuje” w ten sam punkt na niebie (w pobliże Gwiazdy Polarnej).\n2. **Raz jedna półkula, raz druga.** W czerwcu do Słońca nachylona jest półkula północna, a w grudniu – południowa. Dziś, 21 grudnia, mamy właśnie **przesilenie zimowe**: półkula północna jest odchylona od Słońca najbardziej, a w Polsce trwa najkrótszy dzień w roku.\n3. **Kąt padania promieni.** Gdy Słońce stoi wysoko (lato), jego promienie padają niemal pionowo i energia skupia się na małej powierzchni. Gdy stoi nisko (zima), te same promienie rozkładają się na dużo większej powierzchni – każdy metr kwadratowy dostaje mniej ciepła.\n4. **Długość dnia.** Latem Słońce świeci w Polsce nawet ok. 16,5 godziny, zimą tylko ok. 8 godzin. Mniej godzin słońca = mniej ogrzewania, a długie noce pozwalają Ziemi oddawać ciepło w przestrzeń.\n\n**Analogia z latarką:** zaświeć latarką prosto na stół – dostaniesz mały, jasny krąg. Przechyl latarkę – plama się wydłuża i blednie. Ilość światła jest ta sama, ale rozkłada się na większą powierzchnię. Tak właśnie działa zima.\n\n### Krok 4: Dowód, że to nie odległość\n\nNajprostszy argument: **na półkuli południowej pory roku są odwrócone.** Gdy my mamy zimę, w Australii, Argentynie czy RPA trwa lato – w Sydney Boże Narodzenie spędza się na plaży. Gdyby za pory roku odpowiadała odległość od Słońca, cała Ziemia miałaby zimę i lato w tym samym czasie.\n\n### Krok 5: Czy ta odległość w ogóle coś zmienia?\n\nTak, choć niewiele i nie tam, gdzie byśmy się spodziewali.\n\n- **Więcej światła w styczniu.** Natężenie światła słabnie z kwadratem odległości, więc 3% różnicy w odległości daje ok. **6–7% więcej energii słonecznej** docierającej do Ziemi w styczniu niż w lipcu.\n- **Krótsza zima na północy.** Zgodnie z drugim prawem Keplera Ziemia porusza się najszybciej w okolicach peryhelium. Dlatego astronomiczna zima na półkuli północnej trwa ok. **89 dni**, a lato ok. **93 dni**. Nasza zima jest więc o kilka dni krótsza!\n- **Łagodniejsze skrajności.** Półkula północna ma zimę wtedy, gdy Ziemia jest bliżej Słońca, a lato – gdy jest dalej. To trochę łagodzi różnice między porami roku. Na południu jest odwrotnie, ale tam większość powierzchni to oceany, które i tak wygładzają temperatury.\n\n### Krok 6: To się zmienia – cykle Milankovicia\n\nData peryhelium nie jest stała na zawsze. Przesuwa się o około **jeden dzień na 58 lat**. W XIII wieku peryhelium wypadało niemal dokładnie w dniu przesilenia zimowego, a za kilka tysięcy lat przesunie się aż na marzec. Zmienia się też kształt orbity i kąt nachylenia osi (od ok. 22,1° do 24,5°).\n\n- **Milutin Milanković (1879–1958)** – serbski inżynier, matematyk i astrofizyk, urodzony we wsi Dalj (dziś Chorwacja). Doktoryzował się w Wiedniu, projektował betonowe mosty i tamy, a potem przez resztę życia wykładał na Uniwersytecie w Belgradzie. Część obliczeń wykonał w czasie I wojny światowej, gdy jako jeniec był internowany w Budapeszcie. Pokazał, że powolne zmiany orbity Ziemi (cykle trwające ok. 100 000, 41 000 i ok. 23 000 lat) zmieniają ilość światła docierającego latem do wysokich szerokości geograficznych – i w ten sposób **wyznaczają rytm epok lodowcowych**. Dziś te zmiany nazywamy **cyklami Milankovicia**.\n\n### Podsumowanie\n\n1. Orbita Ziemi to lekko spłaszczona elipsa – w styczniu jesteśmy ok. 5 mln km bliżej Słońca niż w lipcu.\n2. Odkrył to **Kepler**, korzystając z pomiarów **Tychona Brahe**.\n3. Pory roku tworzy **nachylenie osi Ziemi o 23,4°**, które zmienia kąt padania promieni i długość dnia.\n4. Dowód: na półkuli południowej pory roku są odwrotne.\n5. Bliskość Słońca w styczniu skraca naszą zimę o kilka dni i daje ok. 6–7% więcej energii słonecznej.",
+  "more": "Poczytaj o trzecim prawie Keplera (jak okres obiegu planety zależy od jej odległości od Słońca) i o tym, jak cykle Milankovicia wyznaczały rytm epok lodowcowych.",
+  "sources": [
+   {
+    "t": "EarthSky – Earth comes closest to the sun every year in early January",
+    "u": "https://earthsky.org/tonight/earth-comes-closest-to-sun-every-year-in-early-january/"
+   },
+   {
+    "t": "NASA Science – Orbits and Kepler’s Laws",
+    "u": "https://science.nasa.gov/solar-system/orbits-and-keplers-laws"
+   },
+   {
+    "t": "NASA Earth Observatory – Milutin Milankovitch",
+    "u": "https://science.nasa.gov/earth/earth-observatory/milutin-milankovitch"
+   },
+   {
+    "t": "timeanddate.com – Perihelion, aphelion and solstices",
+    "u": "https://timeanddate.com/astronomy/perihelion-aphelion-solstice.html"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-22",
+  "field": "hist",
+  "title": "Wielka wojna z emu",
+  "hook": "Armia Australii przegrała z ptakami!",
+  "quiz": [
+   {
+    "q": "W którym roku była wojna z emu?",
+    "a": [
+     "1918",
+     "1932",
+     "1945"
+    ],
+    "ok": 1,
+    "why": "Operacja trwała od 2 listopada do 10 grudnia 1932 roku."
+   },
+   {
+    "q": "Ile emu najechało farmy?",
+    "a": [
+     "ok. 20 tysięcy",
+     "ok. 200",
+     "ok. 2 milionów"
+    ],
+    "ok": 0,
+    "why": "Susza zepchnęła ok. 20 tysięcy emu na pola pszenicy w Australii Zachodniej."
+   },
+   {
+    "q": "Czym strzelali żołnierze?",
+    "a": [
+     "Z armat",
+     "Z łuków",
+     "Z karabinów Lewisa"
+    ],
+    "ok": 2,
+    "why": "Trzech artylerzystów miało dwa karabiny maszynowe Lewisa i 10 000 naboi."
+   }
+  ],
+  "intro": "W 1932 roku rząd Australii wysłał żołnierzy z karabinami maszynowymi, żeby rozprawić się z emu niszczącymi pola pszenicy. Skończyło się to jedną z najzabawniejszych kompromitacji w historii wojskowości.",
+  "body": "### Tło: żołnierze, którzy zostali rolnikami\n\n1. **Po I wojnie światowej** rząd Australii dał weteranom ziemię w Australii Zachodniej (tzw. *soldier settlers*, „żołnierze-osadnicy”). Ponad 5000 byłych żołnierzy zostało rolnikami, głównie uprawiającymi pszenicę.\n2. **Ziemia była kiepska**: słaba gleba, nieregularne deszcze. Do tego w latach 30. przyszedł **Wielki Kryzys** – ceny pszenicy spadły, a obiecane dopłaty nie nadchodziły.\n3. **Rok 1932 – susza.** Emu nie są ptakami stricte wędrownymi, ale w czasie suszy zbierają się w ogromne stada i idą tam, gdzie jest woda i jedzenie – czyli na pola pszenicy.\n4. **Inwazja.** Około **20 tysięcy emu** wkroczyło na farmy w okolicach **Campion** i **Walgoolan**. Ptaki zjadały i deptały zboże oraz łamały płoty, przez które wchodziły potem króliki.\n\n### Kim jest emu (i dlaczego to groźny przeciwnik)\n\n- **Rozmiar:** prawie 2 metry wzrostu, drugi największy ptak świata po strusiu.\n- **Prędkość:** biega ok. 50 km/h, krok ma ponad metr długości.\n- **Odporność:** gęste pióra sprawiały, że trafiony ptak często biegł dalej.\n- **Zachowanie stadne:** zagrożone stado rozbiega się na wszystkie strony.\n\n### Przebieg „wojny” krok po kroku\n\n1. **Prośba farmerów.** Rolnicy, wielu z nich weteranów, poprosili rząd o pomoc wojska.\n2. **Zgoda ministra.** Minister obrony **sir George Pearce** zgodził się – pod warunkiem, że stan zapłaci za transport, a farmerzy zapewnią jedzenie, nocleg i zapłacą za amunicję.\n3. **Siły zbrojne.** Trzech żołnierzy Królewskiej Australijskiej Artylerii: **major Meredith**, sierżant S. McMurray i kanonier J. O’Halloran. Uzbrojenie: **dwa karabiny maszynowe Lewisa** i **10 000 naboi**. Towarzyszył im operator kroniki Fox Movietone.\n4. **2 listopada 1932 – pierwsza próba.** Ptaki były poza zasięgiem; gdy próbowano je zagonić w zasadzkę, stado rozpierzchło się na małe grupki.\n5. **4 listopada – zasadzka przy wodopoju.** Podeszło ok. tysiąca emu, ale po zabiciu ok. 12 ptaków **karabin się zaciął**.\n6. **Kompromitacja.** Strzelanie z jadącej ciężarówki też zawiodło. Po prasowych kpinach Pearce **8 listopada wycofał** wojsko.\n7. **Druga runda.** Operację wznowiono 13 listopada, a **10 grudnia 1932** żołnierzy ostatecznie odwołano.\n\n### Wynik: kto wygrał?\n\n- Meredith raportował **986 zabitych emu** przy **9860 nabojach** (równo 10 na ptaka) i ok. 2500 rannych, które miały później zginąć.\n- Historycy uważają te liczby za **mocno zawyżone**.\n- Ornitolog Dominic Serventy pisał, że emu zastosowały „taktykę partyzancką”, przez co sprzęt wojskowy był nieopłacalny.\n- Opinia publiczna uznała, że **wojnę wygrały ptaki**.\n\n### Co zadziałało naprawdę?\n\n1. **System nagród** za upolowane emu – w 1934 roku w pół roku wypłacono ponad 57 tysięcy nagród.\n2. **Płoty ochronne** – trwałe rozwiązanie.\n3. Prośby o wojsko w 1934, 1943 i 1948 roku odrzucono.\n4. Dziś emu jest gatunkiem chronionym (od 1999 r.), w Australii żyją ich setki tysięcy.\n\n### Ludzie tej historii\n\n- **Major G. P. W. Meredith** (Gwynydd Purves Wynne-Aubrey Meredith) – oficer Królewskiej Australijskiej Artylerii, dowódca „operacji emu”. Zasłynął zdaniem, że emu „mogą stawić czoła karabinom maszynowym z niewrażliwością czołgów”.\n- **Sir George Pearce** (1870–1952) – z zawodu cieśla, senator z Australii Zachodniej przez prawie 40 lat (1901–1938) i wielokrotny minister obrony, także w czasie I wojny światowej. Musiał tłumaczyć się z „wojny” w parlamencie.\n- **Dominic Serventy** (1904–1988) – czołowy ornitolog z Australii Zachodniej, badacz ptaków morskich, współautor klasycznego podręcznika o ptakach tego stanu.\n\n### Dlaczego to ważne?\n\nProblemu przyrodniczego nie zawsze da się rozwiązać siłą. Lepiej zadziałały zachęty ekonomiczne (nagrody) i bariery fizyczne (płoty) – lekcja aktualna do dziś.",
+  "more": "Poczytaj o australijskim „płocie na króliki” (Rabbit-Proof Fence) albo o tym, jak ropucha aga stała się plagą Australii.",
+  "sources": [
+   {
+    "t": "Emu War – Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Emu_War"
+   },
+   {
+    "t": "National Geographic",
+    "u": "https://www.nationalgeographic.com/history/article/australian-emu-war-history"
+   },
+   {
+    "t": "Pearce – Australian Dictionary of Biography",
+    "u": "https://adb.anu.edu.au/biography/pearce-george-foster-7996"
+   },
+   {
+    "t": "Serventy – Australian Dictionary of Biography",
+    "u": "https://adb.anu.edu.au/biography/serventy-dominic-louis-15496"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-23",
+  "field": "jezyk",
+  "title": "Koreański: w restauracji",
+  "hook": "Wołanie na kelnera tu nie jest niegrzeczne!",
+  "quiz": [
+   {
+    "q": "Jak zawołać kelnera?",
+    "a": [
+     "Saranghae!",
+     "Yeogiyo!",
+     "Annyeong!"
+    ],
+    "ok": 1,
+    "why": "„Yeogiyo!” (여기요) znaczy „Tutaj!” i jest zwykłym, grzecznym sposobem przywołania obsługi. „Annyeong” to luźne „cześć”, a „saranghae” to „kocham cię”."
+   },
+   {
+    "q": "Co znaczy „gyesanhae juseyo”?",
+    "a": [
+     "Rachunek proszę",
+     "Wodę proszę",
+     "Smacznego"
+    ],
+    "ok": 0,
+    "why": "계산 (gyesan) to „liczenie/rachunek”, a „juseyo” to „proszę”. Dosłownie: „proszę policzyć”."
+   },
+   {
+    "q": "Co mówi się przed jedzeniem?",
+    "a": [
+     "Gamsahamnida",
+     "Mul juseyo",
+     "Jal meokgetseumnida"
+    ],
+    "ok": 2,
+    "why": "„Jal meokgetseumnida” (잘 먹겠습니다), czyli „będę dobrze jeść”, to podziękowanie przed posiłkiem. „Gamsahamnida” to ogólne „dziękuję”."
+   }
+  ],
+  "intro": "W Korei obsługa czeka, aż ją przywołasz, a cały posiłek obudowany jest kilkoma krótkimi formułkami. Dziś nauczysz się przejść przez wizytę w koreańskiej restauracji od wejścia aż po rachunek.",
+  "body": "### Zanim zaczniesz: jak czytać koreańskie słówka\n\nKoreański zapisuje się alfabetem **hangul** (한글). Stworzył go w XV wieku **król Sejong Wielki** (세종대왕) — władca dynastii Joseon, który panował w latach 1418–1450. Sejong uważał, że chińskie znaki są zbyt trudne dla zwykłych ludzi, więc razem z uczonymi z „Sali Mędrców” opracował prosty alfabet, ogłoszony w 1446 roku. Dziś jego twarz widnieje na banknocie 10 000 wonów, a 9 października Koreańczycy obchodzą Dzień Hangulu.\n\nW tej lekcji przy każdym zwrocie masz trzy rzeczy: **hangul**, **zapis łacinką** (tzw. romanizację) i **znaczenie**. Czytaj łacinkę prawie jak po polsku, z dwoma wyjątkami:\n\n- **eo** to dźwięk pomiędzy polskim „o” a „a” (jak w angielskim „but”),\n- **eu** to krótkie, płaskie „y/u” bez zaokrąglania ust.\n\nWażne słowo-klucz: **juseyo** (주세요) — „proszę dać / poproszę”. Doklejasz je do rzeczy, którą chcesz dostać, i masz gotowe uprzejme zamówienie.\n\n### Krok 1: Wejście i stolik\n\n1. Po wejściu usłyszysz: **Eoseo oseyo!** (어서 오세요) — „Witamy!”. Nie musisz nic odpowiadać, wystarczy skinienie głową.\n2. Kelner zapyta: **Myeot bun-iseyo?** (몇 분이세요?) — „Ile osób?”. Pokaż na palcach albo powiedz: **Du myeong-iyo** (두 명이요) — „Dwie osoby”.\n3. Jeśli chcesz menu: **Menyupan juseyo** (메뉴판 주세요) — „Poproszę kartę”.\n4. Gdy nie czytasz hangulu: **Yeongeo menyu isseoyo?** (영어 메뉴 있어요?) — „Jest menu po angielsku?”.\n\n### Krok 2: Wołanie kelnera — tak, to normalne!\n\nTo jest najważniejsza różnica kulturowa dnia. W Polsce czekamy, aż kelner sam podejdzie, a machanie czy wołanie bywa uznawane za nietakt. W Korei jest odwrotnie: **kelner zwykle nie krąży wokół stolików**, tylko czeka, aż go zawołasz. Dlatego:\n\n- **Yeogiyo!** (여기요!) — dosłownie „Tutaj!”. Najczęstszy sposób, żeby przywołać obsługę.\n- **Jeogiyo!** (저기요!) — dosłownie „Tam!”, w praktyce „Przepraszam!”. Działa tak samo; przewodniki turystyczne często podają właśnie tę formę.\n- W wielu restauracjach na stoliku stoi **przycisk przywołania** (호출벨, *hochulbel*). Wciskasz go, rozlega się „ding-dong”, a kelner przychodzi. Zero stresu.\n\nWołanie głośno i wyraźnie nie jest niegrzeczne — niegrzeczne byłoby raczej strzelanie palcami czy gwizdanie. Mów pewnie, ale spokojnie.\n\n### Krok 3: Zamawianie\n\nSchemat jest zawsze ten sam: **[rzecz] + juseyo**.\n\n- **Mul juseyo** (물 주세요) — „Poproszę wodę”. Woda w większości restauracji jest darmowa, często stoi w dzbanku albo w dystrybutorze do samoobsługi.\n- **Igeo juseyo** (이거 주세요) — „Poproszę to” (pokazując palcem w menu). Ratuje życie, gdy nie znasz nazwy dania.\n- **Hana deo juseyo** (하나 더 주세요) — „Jeszcze jedno, poproszę”.\n- **An maepge hae juseyo** (안 맵게 해 주세요) — „Proszę nie na ostro”. Przydaje się, bo kuchnia koreańska lubi pikantność.\n- **Maewoyo?** (매워요?) — „Czy to ostre?”.\n\n**Ciekawostka: banchan.** Do głównego dania dostaniesz kilka miseczek przystawek — **banchan** (반찬): kimchi, kiełki fasoli, marynowane warzywa. Stawia się je na środku stołu dla wszystkich, a dokładki są zwykle **za darmo**. Wystarczy poprosić: **Banchan deo juseyo** (반찬 더 주세요) — „Poproszę więcej przystawek”.\n\n### Krok 4: Przy stole — dobre maniery\n\n1. **Przed jedzeniem** mówi się **Jal meokgetseumnida** (잘 먹겠습니다) — dosłownie „Będę dobrze jeść”. To podziękowanie dla osoby, która gotuje albo stawia posiłek — trochę jak nasze „smacznego”, ale skierowane do gospodarza.\n2. **Najstarsza osoba zaczyna jeść pierwsza** — reszta czeka. Szacunek dla starszych to podstawa koreańskiej kultury.\n3. **Dzielenie się**: dania stoją na środku i każdy częstuje się ze wspólnych talerzy.\n4. **Pałeczki nie wbija się pionowo w ryż** — tak wygląda ofiara dla zmarłych podczas obrzędów żałobnych.\n5. **Napoje**: nie nalewa się samemu sobie. Nalewasz innym, a gdy ktoś starszy nalewa Tobie, trzymasz kieliszek obiema rękami.\n6. Gdy coś Ci smakuje: **Masisseoyo!** (맛있어요!) — „Pyszne!”. Kucharz będzie zachwycony.\n\n### Krok 5: Płacenie i wyjście\n\n1. Poproś o rachunek: **Gyesanhae juseyo** (계산해 주세요) — „Proszę o rachunek” (dosłownie „Proszę policzyć”).\n2. Bardzo często **płaci się przy kasie przy wyjściu**, a nie przy stoliku. Zabierasz paragon/numer stolika i idziesz do lady.\n3. **Napiwków się w Korei zwykle nie daje.** Zostawienie pieniędzy na stole może wywołać konsternację — kelner może pobiec za Tobą, myśląc, że zapomniałeś reszty.\n4. Wychodząc, powiedz: **Jal meogeosseumnida** (잘 먹었습니다) — „Dobrze zjadłem/zjadłam”, czyli „dziękuję za posiłek”. To lustrzane odbicie zwrotu sprzed jedzenia: przed — „będę dobrze jeść”, po — „dobrze zjadłem”.\n5. Na wynos: **Pojanghae juseyo** (포장해 주세요) — „Proszę zapakować”.\n\n### Ściąga: 8 zwrotów na kartce\n\n\n- **Przywołanie kelnera:** 여기요! / 저기요! (yeogiyo / jeogiyo)\n- **Poproszę kartę:** 메뉴판 주세요 (menyupan juseyo)\n- **Poproszę wodę:** 물 주세요 (mul juseyo)\n- **Poproszę to:** 이거 주세요 (igeo juseyo)\n- **Nie na ostro:** 안 맵게 해 주세요 (an maepge hae juseyo)\n- **Przed jedzeniem:** 잘 먹겠습니다 (jal meokgetseumnida)\n- **Rachunek:** 계산해 주세요 (gyesanhae juseyo)\n- **Po jedzeniu:** 잘 먹었습니다 (jal meogeosseumnida)\n\n### Mini-scenka do przećwiczenia na głos\n\n- **Ty:** Yeogiyo! *(Tutaj!)*\n- **Kelner:** Ne! *(Tak?)*\n- **Ty:** Bibimbap hana, mul juseyo. *(Jeden bibimbap i wodę poproszę.)*\n- *(jedzenie przychodzi)* **Ty:** Jal meokgetseumnida!\n- *(po jedzeniu)* **Ty:** Yeogiyo! Gyesanhae juseyo.\n- *(przy wyjściu)* **Ty:** Jal meogeosseumnida! Masisseoyo!\n\n**Zapamiętaj trzy filary:** zawołaj odważnie (**yeogiyo**), poproś grzecznie (**…juseyo**) i podziękuj przed i po jedzeniu (**jal meokgetseumnida / jal meogeosseumnida**).",
+  "more": "Spróbuj nauczyć się czytać hangul — 24 podstawowe litery da się opanować w jeden wieczór, a wtedy przeczytasz menu sam. Warto też poczytać o koreańskim barbecue i zasadach polewania soju.",
+  "sources": [
+   {
+    "t": "Seoul Tourism Organization — Korean phrases for travelers",
+    "u": "https://www.seoultourism.org/korean-phrases-for-travelers/"
+   },
+   {
+    "t": "MICHELIN Guide — Etiquette 101: A Korean’s Guide to Dining",
+    "u": "https://guide.michelin.com/en/article/features/etiquette-101-a-korean-s-guide-to-dining"
+   },
+   {
+    "t": "90 Day Korean — Korean restaurant phrases",
+    "u": "https://www.90daykorean.com/?p=26672"
+   },
+   {
+    "t": "Culture Trip — A Guide to Korean Table Manners",
+    "u": "https://theculturetrip.com/asia/south-korea/articles/a-guide-to-korean-table-manners"
+   }
+  ]
+ }
 ]
